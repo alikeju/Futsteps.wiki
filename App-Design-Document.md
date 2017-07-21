@@ -3,11 +3,8 @@ Welcome to the Futsteps wiki!
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
-       My objective is to enable users to document their whereabouts in a group setting.
     * [Audience](#audience)
-       My audience is going to be church groups, businesses that need to market their organization. The age range           varies since any age can use this app.
     * [Experience](#experience)
-      As a normal user I want to be able to accurately document where I go so that other users see where I went and do not go there.
   * [Technical](#technical)
     * [Screens](#Screens)
     * [External services](#external-services)
@@ -32,7 +29,7 @@ The goal of Futsteps is to let users document where they went to notify other us
 For now, this app is targeting my mother's church and will expand to other churches and organizations who hand out flyers and need to document where their flyers went.
 #### Experience
 [how will your users interact with this app?]
-
+ As a normal user I want to be able to accurately document where I go so that other users see where I went and do not go there.
 [Back to top ^](#)
 
 ---
