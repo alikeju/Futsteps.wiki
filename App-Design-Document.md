@@ -69,14 +69,16 @@ For now, this app is targeting my mother's church and will expand to other churc
 #### Week 1
 _planning your app_
 * [goals for the week]
-- Creating a LoginPage using Firebase.
-- Username Page
-- Downloading the GoogleMaps API.
-- Making sure the GoogleMaps page appears on the view controller.
-- Allowing the user to document where they went.
+- Creating a LoginPage using Firebase. [1 hour]
+- Username Page [1 hour]
+- Downloading the GoogleMaps API. [1 hour]
+- Making sure the GoogleMaps page appears on the view controller. [2 hours]
+- Asking the viewers for their location. [4 hour]
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
+- Getting a more detailed street view.
+- Putting down where they went and having Futsteps highlight it.
 
 #### Week 3
 * [goals for the week]
