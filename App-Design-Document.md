@@ -1,0 +1,98 @@
+Welcome to the Futsteps wiki!
+
+## Table of Contents
+  * [App Design](#app-design)
+    * [Objective](#objective)
+       My objective is to enable users to document their whereabouts in a group setting.
+    * [Audience](#audience)
+       My audience is going to be church groups, businesses that need to market their organization. The age range           varies since any age can use this app.
+    * [Experience](#experience)
+      As a normal user I want to be able to accurately document where I go so that other users see where I went and do not go there.
+  * [Technical](#technical)
+    * [Screens](#Screens)
+    * [External services](#external-services)
+    * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
+  * [MVP Milestones](#mvp-milestones)
+    * [Week 1](#week-1)
+    * [Week 2](#week-2)
+    * [Week 3](#week-3)
+    * [Week 4](#week-4)
+    * [Week 5](#week-5)
+    * [Week 6](#week-6)
+
+---
+
+### App Design
+
+#### Objective
+[explain the goal of the app]
+The goal of Futsteps is to let users document where they went to notify other users. 
+#### Audience
+[who is this app targeting?]
+For now, this app is targeting my mother's church and will expand to other churches and organizations who hand out flyers and need to document where their flyers went.
+#### Experience
+[how will your users interact with this app?]
+
+[Back to top ^](#)
+
+---
+
+### Technical
+
+#### Screens
+* [list the different screens used in the app]
+- Login Page
+- Username
+- Google Maps Screen
+#### External services
+* [list which APIs or external services will your app use?]
+- Google Maps API
+#### Views, View Controllers, and other Classes
+* Views
+  * [list all views you will need]
+- LoginView
+* View Controllers
+  * [list all view controllers you will need]
+- LoginViewController
+- CreateUsernameViewController
+- GoogleMapsViewController
+* Other Classes
+  * [list any other classes you will need]
+
+#### Data models
+* [list all Firebase data models your app will need]
+
+[Back to top ^](#)
+
+---
+
+### MVP Milestones
+[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+
+#### Week 1
+_planning your app_
+* [goals for the week]
+- Creating a LoginPage using Firebase.
+- Username Page
+- Downloading the GoogleMaps API.
+- Making sure the GoogleMaps page appears on the view controller.
+- Allowing the user to document where they went.
+#### Week 2
+_finishing a usable build_
+* [goals for the week, should be finishing a usable app]
+
+#### Week 3
+* [goals for the week]
+
+#### Week 4
+* [goals for the week, should be finishing all core features]
+
+#### Week 5
+_starting the polish_
+* [goals for the week]
+
+#### Week 6
+_submitting to the App Store_
+* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+[Back to top ^](#)
