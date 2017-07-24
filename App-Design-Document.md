@@ -58,7 +58,10 @@ For now, this app is targeting my mother's church and will expand to other churc
 
 #### Data models
 * [list all Firebase data models your app will need]
-
+'Firebase/Auth'
+'Firebase/Database'
+'Firebase/Crash'
+'Firebase/Analytics'
 [Back to top ^](#)
 
 ---
@@ -74,6 +77,8 @@ _planning your app_
 - Downloading the GoogleMaps API. [1 hour]
 - Making sure the GoogleMaps page appears on the view controller. [2 hours]
 - Asking the viewers for their location. [4 hour]
+- Getting the Organization Login
+- Connecting the Individual to the Organization.
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
