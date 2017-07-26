@@ -74,22 +74,20 @@ _planning your app_
 * [goals for the week]
 - Creating a LoginPage using Firebase. [1 hour]
 - Username Page [1 hour]
-- Downloading the GoogleMaps API. [1 hour]
-- Making sure the GoogleMaps page appears on the view controller. [2 hours]
-- Asking the viewers for their location. [4 hour]
 - Getting the Organization Login
 - Connecting the Individual to the Organization.
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-- Getting a more detailed street view.
-- Putting down where they went and having Futsteps highlight it.
-
+- Downloading the GoogleMaps API. [1 hour]
+- Making sure the GoogleMaps page appears on the view controller. [2 hours]
+- Asking the viewers for their location. [4 hour]
 #### Week 3
 * [goals for the week]
-
+- Getting a more detailed street view.
 #### Week 4
 * [goals for the week, should be finishing all core features]
+- Putting down where they went and having Futsteps highlight it.
 
 #### Week 5
 _starting the polish_
