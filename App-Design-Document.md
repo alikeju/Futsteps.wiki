@@ -75,6 +75,7 @@ _planning your app_
 - Creating a LoginPage using Firebase. [1 hour]
 - Username Page [1 hour]
 - Getting the Organization Login
+- Getting the Member Login
 - Connecting the Individual to the Organization.
 #### Week 2
 _finishing a usable build_
