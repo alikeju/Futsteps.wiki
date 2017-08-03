@@ -80,12 +80,13 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-- Downloading the GoogleMaps API. [1 hour]
-- Making sure the GoogleMaps page appears on the view controller. [2 hours]
-- Asking the viewers for their location. [4 hour]
+- Getting my firebase to have it's appropriate children.
 #### Week 3
 * [goals for the week]
-- Getting a more detailed street view.
+- Downloading the GoogleMaps API. [1 hour]
+- Making sure the GoogleMaps page appears on the view controller. [2 hours]
+- Asking the viewers for their location. [1 day]
+- Getting a more detailed street view. [2 days]
 #### Week 4
 * [goals for the week, should be finishing all core features]
 - Putting down where they went and having Futsteps highlight it.
