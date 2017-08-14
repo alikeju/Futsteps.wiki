@@ -94,6 +94,8 @@ _finishing a usable build_
 #### Week 5
 _starting the polish_
 * [goals for the week]
+- Making sure the posts are only displaying only if the members are in that organization.
+- * Maybe making the UI look better.
 
 #### Week 6
 _submitting to the App Store_
